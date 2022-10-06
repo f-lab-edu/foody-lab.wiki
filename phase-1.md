@@ -39,7 +39,7 @@ merge 전 리뷰어는 2명으로 결정했습니다.
 
 구체적인 코드 포맷팅 옵션은 다음과 같습니다.
 
-Tap : 4, indent : 4, continuaction indent : 4 (이는 모두 인텔리제이의 디폴트입니다.)
+Tap : 4, indent : 4, continuaction indent : 4 
 
 추가로 소나린트 플러그인도 이용하기로 결정했습니다.
 
