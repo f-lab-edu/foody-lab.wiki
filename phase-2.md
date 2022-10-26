@@ -30,3 +30,4 @@ Order와 Coupon을 받아 결제합니다.
 ## 이밖의 다른 개발 내용
 * string format -> slf4j의 format메소드로 변경, 더 빠르다고 합니다 [링크](https://eminentstar.tistory.com/77)
 * 로깅 레벨 체크, 소나린트 권장 사항입니다 위의 링크에서 기술하고 있습니다.
+* 오토 박싱 주의, 레퍼 클래스-primitive타입 간에는 박싱이 되며 불필요한 객체 생성이 발생할 수 있다.
